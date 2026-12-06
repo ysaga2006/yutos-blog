@@ -27,7 +27,8 @@ for p in posts:
 <title>{meta["title"]}</title>
 </head>
 <body>
-<time datetime={meta["date"]}>
+<h1>{meta["title"]}</h1>
+<time datetime="{meta["date"]}">{meta["date"]}</time>
 {body}
 </body>
 </html>"""
